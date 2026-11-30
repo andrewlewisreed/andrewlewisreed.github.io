@@ -1,24 +1,24 @@
 {
- "week_of": "2026-11-23T08:05:00-08:00",
- "captured_at": "2026-11-23T16:05:59Z",
+ "week_of": "2026-11-30T08:05:00-08:00",
+ "captured_at": "2026-11-30T16:05:35Z",
  "timezone": "America/Los_Angeles",
  "note": "Weekly baseline captured at the first update on or after Monday 8:05 AM PT.",
  "repeaters": {
   "dupont": {
-   "relays_24h": 4854,
-   "two_way": 43
+   "relays_24h": 4342,
+   "two_way": 39
   },
   "saigon": {
-   "relays_24h": 3075,
-   "two_way": 64
+   "relays_24h": 3085,
+   "two_way": 78
   },
   "funky": {
-   "relays_24h": 408,
-   "two_way": 19
+   "relays_24h": 335,
+   "two_way": 10
   },
   "wardcamp": {
-   "relays_24h": 691,
-   "two_way": 7
+   "relays_24h": 553,
+   "two_way": 3
   }
  }
 }
