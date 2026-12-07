@@ -1,5 +1,5 @@
 {
-    "updated_at":  "2026-12-07T10:52:00-08:00",
+    "updated_at":  "2026-12-07T11:52:22-08:00",
     "source":  "reed-export/repeater_status.json",
     "repeaters":  [
                       {
@@ -8,7 +8,7 @@
                           "slug":  "saigon",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-07T10:36:35-08:00",
+                          "polled_at":  "2026-12-07T11:36:44-08:00",
                           "ok_at":  "2026-12-07T09:36:22-08:00",
                           "battery_v":  4.12,
                           "uptime_s":  1882796,
@@ -37,7 +37,7 @@
                           "slug":  "dupont",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-07T10:38:57-08:00",
+                          "polled_at":  "2026-12-07T11:39:06-08:00",
                           "ok_at":  "2026-12-02T06:07:15-08:00",
                           "battery_v":  4.17,
                           "temperature_c":  16.0,
@@ -67,7 +67,7 @@
                           "slug":  "funky",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-07T10:41:19-08:00",
+                          "polled_at":  "2026-12-07T11:41:34-08:00",
                           "ok_at":  "2026-12-07T02:17:02-08:00",
                           "battery_v":  4.04,
                           "temperature_c":  7.7,
@@ -97,7 +97,7 @@
                           "slug":  "wardcamp",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-07T10:43:48-08:00",
+                          "polled_at":  "2026-12-07T11:43:58-08:00",
                           "ok_at":  "2026-12-04T13:53:51-08:00",
                           "battery_v":  2.67,
                           "temperature_c":  23.5,
