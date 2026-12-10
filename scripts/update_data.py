@@ -35,7 +35,7 @@ from datetime import datetime, timedelta, timezone
 BASE = "https://corescope.wcmesh.com"
 USER_AGENT = "reed-mesh-status/1.0 (+https://andrewlewisreed.github.io)"
 REPEATERS = [
-    ("Mr. DuPont", "DuPont", "dupont", "2af8f8abe8cdebecf0a1226f77a329a2df0e0be1e503c4540a057877032e91c0"),
+    ("Mr. Wayne SNA", "Wayne", "wayne", "24ddd75597090822bd4ee531bf42353a25d970291aba80d67a886e0448cb39ca"),
     ("Saigon Westminster", "Saigon", "saigon", "01d6facbe50e8a082f50f68827ab6773c2a86226fc87b57fddce21012d36a6a1"),
     ("Funky Pair", "Funky", "funky", "2823823887846a995da49684adc7c0c9f64a7708d94c706d3435311eee96a6b0"),
     ("Wardcamp", "Wardcamp", "wardcamp", "f3e203f3938f67e8415b5ae4d2f301a90b8f94970367b46158a0172fb1f28571"),
@@ -436,7 +436,7 @@ def main():
         reps.append(e)
 
     write_json(HISTORY, history)
-    order = ["saigon", "dupont", "funky", "wardcamp"]
+    order = ["saigon", "wayne", "funky", "wardcamp"]
     ordered = [next(r for r in reps if r["slug"] == s) for s in order if any(r["slug"] == s for r in reps)]
     summary = "REED mesh: " + ", ".join(
         f"{r['short']} {fmt_rly(r.get('relays_24h'))} rly/24h" if i == 0 else f"{r['short']} {fmt_rly(r.get('relays_24h'))}"
