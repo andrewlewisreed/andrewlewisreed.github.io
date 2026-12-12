@@ -1,5 +1,5 @@
 {
-    "updated_at":  "2026-12-11T19:24:19-08:00",
+    "updated_at":  "2026-12-11T20:24:19-08:00",
     "source":  "reed-export/repeater_status.json",
     "repeaters":  [
                       {
@@ -96,7 +96,7 @@
                           "slug":  "wayne",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-11T19:23:19-08:00",
+                          "polled_at":  "2026-12-11T20:23:19-08:00",
                           "ok_at":  "2026-12-11T03:35:38-08:00",
                           "battery_v":  3.79,
                           "uptime_s":  134519,
