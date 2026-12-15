@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-14T23:16:46-08:00",
+"updated_at": "2026-12-15T00:13:08-08:00",
 "days": 30,
 "fields": ["battery_v","temperature_c","uptime_s","noise_floor","last_snr","last_rssi","tx_duty_pct","rx_duty_pct","tx_airtime_s","rx_airtime_s","packets_recv","packets_sent","recv_flood","sent_flood","recv_direct","sent_direct","flood_dups","direct_dups","recv_errors","full_events","tx_queue"],
 "repeaters": {
@@ -619,6 +619,9 @@
 {"t":"2026-12-13T15:08:47-08:00","battery_v":4.15,"uptime_s":2240384,"noise_floor":-117,"last_snr":4.75,"last_rssi":-111,"tx_duty_pct":2.95,"rx_duty_pct":15.34,"tx_airtime_s":55205,"rx_airtime_s":301986,"packets_recv":980996,"packets_sent":173305,"recv_flood":950426,"sent_flood":172778,"recv_direct":29369,"sent_direct":527,"flood_dups":53776,"direct_dups":143,"recv_errors":442867,"full_events":0,"tx_queue":0},
 {"t":"2026-12-14T01:11:04-08:00","battery_v":4.05,"uptime_s":2276527,"noise_floor":-118,"last_snr":2.5,"last_rssi":-115,"tx_duty_pct":3,"rx_duty_pct":16.09,"tx_airtime_s":56288,"rx_airtime_s":307800,"packets_recv":999617,"packets_sent":176655,"recv_flood":968553,"sent_flood":176120,"recv_direct":29841,"sent_direct":535,"flood_dups":2970,"direct_dups":145,"recv_errors":452277,"full_events":0,"tx_queue":0},
 {"t":"2026-12-14T06:08:17-08:00","battery_v":4.05,"temperature_c":6.2,"uptime_s":2294393,"noise_floor":-118,"last_snr":3,"last_rssi":-114,"tx_duty_pct":1.87,"rx_duty_pct":10.55,"tx_airtime_s":56622,"rx_airtime_s":309684,"packets_recv":1005890,"packets_sent":177721,"recv_flood":974587,"sent_flood":177178,"recv_direct":30067,"sent_direct":543,"flood_dups":7924,"direct_dups":148,"recv_errors":455539,"full_events":0,"tx_queue":0}
+],
+"lakemathews": [
+{"t":"2026-12-14T23:16:46-08:00","uptime_s":125890,"noise_floor":-118,"last_snr":6.25,"tx_duty_pct":2.86,"rx_duty_pct":11.52,"tx_airtime_s":3604,"rx_airtime_s":14504,"packets_recv":47586,"packets_sent":11474,"recv_flood":46219,"sent_flood":11376,"flood_dups":34660,"recv_errors":23421,"full_events":0}
 ],
 "wardcamp": [
 {"t":"2026-11-19T02:48:23-08:00"},
