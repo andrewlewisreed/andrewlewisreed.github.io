@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-16T01:18:06-08:00",
+"updated_at": "2026-12-16T02:13:32-08:00",
 "days": 30,
 "fields": ["battery_v","temperature_c","uptime_s","noise_floor","last_snr","last_rssi","tx_duty_pct","rx_duty_pct","tx_airtime_s","rx_airtime_s","packets_recv","packets_sent","recv_flood","sent_flood","recv_direct","sent_direct","flood_dups","direct_dups","recv_errors","full_events","tx_queue"],
 "repeaters": {
@@ -905,7 +905,8 @@
 {"t":"2026-12-14T23:11:14-08:00","battery_v":4.11,"temperature_c":10,"uptime_s":638612,"noise_floor":-118,"last_snr":6.75,"last_rssi":-109,"tx_duty_pct":3.16,"rx_duty_pct":16.51,"tx_airtime_s":17495,"rx_airtime_s":93227,"packets_recv":302922,"packets_sent":54615,"recv_flood":289539,"sent_flood":54177,"recv_direct":13089,"sent_direct":438,"flood_dups":37842,"direct_dups":20,"recv_errors":115150,"full_events":2,"tx_queue":0},
 {"t":"2026-12-15T02:10:08-08:00","battery_v":4.1,"uptime_s":649313,"noise_floor":-118,"last_snr":5.5,"last_rssi":-111,"tx_duty_pct":2.4,"rx_duty_pct":13.38,"tx_airtime_s":17752,"rx_airtime_s":94659,"packets_recv":307324,"packets_sent":55387,"recv_flood":293879,"sent_flood":54943,"recv_direct":13150,"sent_direct":444,"flood_dups":41401,"direct_dups":23,"recv_errors":116748,"full_events":2,"tx_queue":0},
 {"t":"2026-12-15T10:11:33-08:00","battery_v":4.16,"uptime_s":678196,"noise_floor":-117,"last_snr":3.75,"last_rssi":-112,"tx_duty_pct":2.65,"rx_duty_pct":14.33,"tx_airtime_s":18518,"rx_airtime_s":98797,"packets_recv":320258,"packets_sent":57705,"recv_flood":306604,"sent_flood":57247,"recv_direct":13345,"sent_direct":458,"flood_dups":51771,"direct_dups":25,"recv_errors":121355,"full_events":2,"tx_queue":0},
-{"t":"2026-12-15T17:12:02-08:00","battery_v":4.12,"temperature_c":14,"uptime_s":703455,"noise_floor":-117,"last_snr":4.75,"last_rssi":-112,"tx_duty_pct":3.1,"rx_duty_pct":16.89,"tx_airtime_s":19301,"rx_airtime_s":103064,"packets_recv":334097,"packets_sent":60171,"recv_flood":320262,"sent_flood":59703,"recv_direct":13511,"sent_direct":468,"flood_dups":62940,"direct_dups":27,"recv_errors":126597,"full_events":2,"tx_queue":0}
+{"t":"2026-12-15T17:12:02-08:00","battery_v":4.12,"temperature_c":14,"uptime_s":703455,"noise_floor":-117,"last_snr":4.75,"last_rssi":-112,"tx_duty_pct":3.1,"rx_duty_pct":16.89,"tx_airtime_s":19301,"rx_airtime_s":103064,"packets_recv":334097,"packets_sent":60171,"recv_flood":320262,"sent_flood":59703,"recv_direct":13511,"sent_direct":468,"flood_dups":62940,"direct_dups":27,"recv_errors":126597,"full_events":2,"tx_queue":0},
+{"t":"2026-12-16T02:12:13-08:00","battery_v":4.09,"uptime_s":735831,"noise_floor":-117,"last_snr":4,"last_rssi":-112,"tx_duty_pct":2.84,"rx_duty_pct":15.47,"tx_airtime_s":20220,"rx_airtime_s":108072,"packets_recv":350098,"packets_sent":63005,"recv_flood":335993,"sent_flood":62515,"recv_direct":13760,"sent_direct":490,"flood_dups":10266,"direct_dups":30,"recv_errors":132923,"full_events":2,"tx_queue":0}
 ]
 }
 }
