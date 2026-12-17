@@ -4,10 +4,6 @@
  "timezone": "America/Los_Angeles",
  "note": "Weekly baseline captured at the first update on or after Monday 8:05 AM PT.",
  "repeaters": {
-  "dupont": {
-   "relays_24h": 1115,
-   "two_way": 20
-  },
   "saigon": {
    "relays_24h": 2243,
    "two_way": 74
