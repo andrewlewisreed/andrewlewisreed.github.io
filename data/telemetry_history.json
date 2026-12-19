@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-19T12:21:45-08:00",
+"updated_at": "2026-12-19T13:21:48-08:00",
 "days": 30,
 "fields": ["battery_v","temperature_c","uptime_s","noise_floor","last_snr","last_rssi","tx_duty_pct","rx_duty_pct","tx_airtime_s","rx_airtime_s","packets_recv","packets_sent","recv_flood","sent_flood","recv_direct","sent_direct","flood_dups","direct_dups","recv_errors","full_events","tx_queue"],
 "repeaters": {
@@ -644,7 +644,8 @@
 {"t":"2026-12-15T12:17:33-08:00","uptime_s":172738,"noise_floor":-118,"last_snr":7.5,"tx_duty_pct":3.08,"rx_duty_pct":14.09,"tx_airtime_s":4857,"rx_airtime_s":20343,"packets_recv":65695,"packets_sent":15255,"recv_flood":63854,"sent_flood":15145,"flood_dups":48452,"recv_errors":32857,"full_events":0},
 {"t":"2026-12-16T02:13:32-08:00","uptime_s":222897,"noise_floor":-118,"last_snr":7.25,"tx_duty_pct":2.91,"rx_duty_pct":13.55,"tx_airtime_s":6319,"rx_airtime_s":27139,"packets_recv":87690,"packets_sent":19849,"recv_flood":85522,"sent_flood":19728,"flood_dups":65460,"recv_errors":44545,"full_events":0},
 {"t":"2026-12-17T03:18:49-08:00","uptime_s":313215,"noise_floor":-118,"last_snr":9.5,"tx_duty_pct":2.92,"rx_duty_pct":13.65,"tx_airtime_s":8958,"rx_airtime_s":39463,"packets_recv":128275,"packets_sent":28281,"recv_flood":125545,"sent_flood":28142,"flood_dups":65535,"recv_errors":66311,"full_events":0},
-{"t":"2026-12-18T01:19:32-08:00","uptime_s":392429,"noise_floor":-117,"last_snr":7.5,"tx_duty_pct":3.21,"rx_duty_pct":15.13,"tx_airtime_s":11502,"rx_airtime_s":51450,"packets_recv":166069,"packets_sent":36096,"recv_flood":162866,"sent_flood":35942,"flood_dups":65535,"recv_errors":86434,"full_events":0}
+{"t":"2026-12-18T01:19:32-08:00","uptime_s":392429,"noise_floor":-117,"last_snr":7.5,"tx_duty_pct":3.21,"rx_duty_pct":15.13,"tx_airtime_s":11502,"rx_airtime_s":51450,"packets_recv":166069,"packets_sent":36096,"recv_flood":162866,"sent_flood":35942,"flood_dups":65535,"recv_errors":86434,"full_events":0},
+{"t":"2026-12-19T12:20:40-08:00","uptime_s":518503,"noise_floor":-118,"last_snr":8.75,"tx_duty_pct":2.65,"rx_duty_pct":12.61,"tx_airtime_s":14840,"rx_airtime_s":67354,"packets_recv":216830,"packets_sent":46448,"recv_flood":212672,"sent_flood":46263,"flood_dups":65535,"recv_errors":113356,"full_events":0}
 ],
 "wardcamp": [
 {"t":"2026-11-19T13:56:37-08:00"},
