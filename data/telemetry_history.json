@@ -1,10 +1,9 @@
 {
-"updated_at": "2026-12-20T00:22:28-08:00",
+"updated_at": "2026-12-20T01:23:00-08:00",
 "days": 30,
 "fields": ["battery_v","temperature_c","uptime_s","noise_floor","last_snr","last_rssi","tx_duty_pct","rx_duty_pct","tx_airtime_s","rx_airtime_s","packets_recv","packets_sent","recv_flood","sent_flood","recv_direct","sent_direct","flood_dups","direct_dups","recv_errors","full_events","tx_queue"],
 "repeaters": {
 "saigon": [
-{"t":"2026-11-20T00:32:40-08:00","battery_v":4.09,"noise_floor":-118},
 {"t":"2026-11-20T01:45:58-08:00","battery_v":4.08,"noise_floor":-116},
 {"t":"2026-11-20T02:46:17-08:00","battery_v":4.08,"noise_floor":-118},
 {"t":"2026-11-20T03:46:40-08:00","battery_v":4.08,"noise_floor":-119},
@@ -558,7 +557,6 @@
 {"t":"2026-12-16T08:13:25-08:00","battery_v":3.79,"uptime_s":583190,"noise_floor":-120,"last_snr":-3,"last_rssi":-88,"tx_duty_pct":2.22,"rx_duty_pct":7.02,"tx_airtime_s":16298,"rx_airtime_s":51443,"packets_recv":173285,"packets_sent":51520,"recv_flood":166856,"sent_flood":48955,"recv_direct":6226,"sent_direct":2565,"flood_dups":65535,"direct_dups":814,"recv_errors":115742,"full_events":2,"tx_queue":0}
 ],
 "funky": [
-{"t":"2026-11-20T00:36:13-08:00","battery_v":4.04,"noise_floor":-120},
 {"t":"2026-11-20T05:52:09-08:00","battery_v":4.05,"noise_floor":-117},
 {"t":"2026-11-20T06:51:49-08:00","battery_v":4.03,"noise_floor":-113},
 {"t":"2026-11-20T07:34:03-08:00","battery_v":4.03,"uptime_s":225863,"noise_floor":-120,"last_snr":3.5,"tx_duty_pct":2.68,"rx_duty_pct":15.15,"tx_airtime_s":4990,"rx_airtime_s":27531,"packets_recv":86823,"packets_sent":15342,"recv_flood":84023,"sent_flood":15225,"flood_dups":2988,"recv_errors":39726,"full_events":0},
@@ -639,7 +637,6 @@
 {"t":"2026-12-19T12:20:40-08:00","uptime_s":518503,"noise_floor":-118,"last_snr":8.75,"tx_duty_pct":2.65,"rx_duty_pct":12.61,"tx_airtime_s":14840,"rx_airtime_s":67354,"packets_recv":216830,"packets_sent":46448,"recv_flood":212672,"sent_flood":46263,"flood_dups":65535,"recv_errors":113356,"full_events":0}
 ],
 "wardcamp": [
-{"t":"2026-11-20T00:36:13-08:00"},
 {"t":"2026-11-20T01:49:34-08:00"},
 {"t":"2026-11-20T02:50:22-08:00"},
 {"t":"2026-11-20T03:51:30-08:00"},
