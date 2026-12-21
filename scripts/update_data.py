@@ -41,6 +41,37 @@ REPEATERS = [
     ("Lake Mathews", "Lake Mathews", "lakemathews", "82df028ebc035c4ae7fc67b61afbb28bf52c2b28ba71e41ff1668c3f49adbae8"),
     ("Wardcamp", "Wardcamp", "wardcamp", "f3e203f3938f67e8415b5ae4d2f301a90b8f94970367b46158a0172fb1f28571"),
 ]
+OC_POLYGON = (  # Orange County, CA outline (lon, lat), simplified from US Census TIGERweb county boundary
+    (-118.0971, 33.7744), (-118.0923, 33.7645), (-118.092, 33.7585), (-118.1141, 33.7461),
+    (-118.1478, 33.6941), (-118.1259, 33.6972), (-118.1075, 33.6688), (-118.0965, 33.6537),
+    (-118.0751, 33.6396), (-118.0498, 33.62), (-118.0336, 33.6094), (-118.0153, 33.5995),
+    (-118.0009, 33.5932), (-117.9738, 33.5762), (-117.934, 33.5493), (-117.8737, 33.5198),
+    (-117.836, 33.5), (-117.8266, 33.497), (-117.8164, 33.4909), (-117.8148, 33.4872),
+    (-117.8113, 33.482), (-117.8044, 33.4766), (-117.7933, 33.4698), (-117.7924, 33.4653),
+    (-117.7905, 33.4612), (-117.7761, 33.4453), (-117.7651, 33.4315), (-117.7414, 33.4101),
+    (-117.7353, 33.4074), (-117.7257, 33.4074), (-117.7136, 33.4088), (-117.6852, 33.3878),
+    (-117.6662, 33.375), (-117.6538, 33.3648), (-117.6479, 33.3636), (-117.6362, 33.3491),
+    (-117.6259, 33.3421), (-117.6111, 33.334), (-117.5961, 33.3859), (-117.5785, 33.4538),
+    (-117.5598, 33.4514), (-117.5382, 33.4549), (-117.5095, 33.4703), (-117.5097, 33.5091),
+    (-117.5038, 33.5089), (-117.5032, 33.5204), (-117.5099, 33.5205), (-117.5102, 33.534),
+    (-117.4877, 33.5643), (-117.413, 33.659), (-117.458, 33.6903), (-117.4746, 33.7038),
+    (-117.4971, 33.7055), (-117.534, 33.7104), (-117.5364, 33.7577), (-117.5691, 33.7646),
+    (-117.5801, 33.768), (-117.5808, 33.7695), (-117.6076, 33.7977), (-117.6621, 33.8575),
+    (-117.6743, 33.858), (-117.6751, 33.8687), (-117.6716, 33.8694), (-117.6793, 33.8776),
+    (-117.7381, 33.9137), (-117.7831, 33.9463), (-117.852, 33.9469), (-117.872, 33.9457),
+    (-117.9114, 33.9461), (-117.9196, 33.9476), (-117.9196, 33.9461), (-117.9765, 33.9461),
+    (-117.9766, 33.9028), (-117.9854, 33.9028), (-117.9853, 33.8955), (-117.9941, 33.8955),
+    (-117.9941, 33.8882), (-118.0029, 33.8882), (-118.0028, 33.8809), (-118.0115, 33.8808),
+    (-118.0114, 33.8734), (-118.0288, 33.8733), (-118.0287, 33.866), (-118.0376, 33.866),
+    (-118.0375, 33.8624), (-118.0419, 33.8623), (-118.0419, 33.8587), (-118.0462, 33.8587),
+    (-118.0461, 33.8536), (-118.0504, 33.8535), (-118.0504, 33.8499), (-118.0547, 33.8498),
+    (-118.0547, 33.8462), (-118.059, 33.8462), (-118.059, 33.8352), (-118.0607, 33.8346),
+    (-118.0633, 33.8315), (-118.0632, 33.8197), (-118.0728, 33.8149), (-118.0847, 33.8029),
+    (-118.0862, 33.7969), (-118.0966, 33.7795), (-118.0971, 33.7744),
+)
+# Lake Mathews is in Riverside County; it never gets an Orange County rank.
+OC_EXCLUDE_SLUGS = {"lakemathews"}
+OC_EXCLUDE_KEYS = {pk.lower() for _n, _s, slug, pk in REPEATERS if slug in OC_EXCLUDE_SLUGS}
 MIN_PKTS = 20
 OFFLINE_AFTER_H = 24
 KM_TO_MI = 0.621371
@@ -203,11 +234,27 @@ def competition_ranks(pairs):
     return out, len(ordered)
 
 
+def in_orange_county(lat, lon):
+    """True if (lat, lon) is inside the OC outline. Coordinates are used in memory only."""
+    la, lo = _num(lat), _num(lon)
+    if la is None or lo is None or (la == 0 and lo == 0):
+        return False
+    inside = False
+    j = len(OC_POLYGON) - 1
+    for i, (xi, yi) in enumerate(OC_POLYGON):
+        xj, yj = OC_POLYGON[j]
+        if (yi > la) != (yj > la) and lo < (xj - xi) * (la - yi) / (yj - yi) + xi:
+            inside = not inside
+        j = i
+    return inside
+
+
 def corescope_ranks(listing):
     """Rank our repeaters from the CoreScope repeater list. Store no other names or coords."""
     our = {pk.lower() for *_, pk in REPEATERS}
     nodes = (listing or {}).get("nodes") or []
     useful, relays = [], []
+    oc_useful, oc_relays = [], []
     scores = {}
     for n in nodes:
         if (n or {}).get("role") != "repeater":
@@ -220,6 +267,11 @@ def corescope_ranks(listing):
             useful.append((pk, us))
         if rc is not None:
             relays.append((pk, rc))
+        if pk not in OC_EXCLUDE_KEYS and in_orange_county(n.get("lat"), n.get("lon")):
+            if us is not None:
+                oc_useful.append((pk, us))
+            if rc is not None:
+                oc_relays.append((pk, rc))
         if pk in our:
             grade = n.get("usefulness_grade")
             if grade is not None:
@@ -234,6 +286,8 @@ def corescope_ranks(listing):
             }
     u_rank, u_total = competition_ranks(useful)
     r_rank, r_total = competition_ranks(relays)
+    oc_u_rank, oc_u_total = competition_ranks(oc_useful)
+    oc_r_rank, oc_r_total = competition_ranks(oc_relays)
     # Prefer counts.repeaters / total from the API when present
     total = None
     counts = (listing or {}).get("counts") or {}
@@ -250,6 +304,10 @@ def corescope_ranks(listing):
         row["usefulness_rank"] = u_rank.get(pk)
         row["relay_rank"] = r_rank.get(pk)
         row["ranked_of"] = total
+        if pk in oc_u_rank or pk in oc_r_rank:
+            row["oc_usefulness_rank"] = oc_u_rank.get(pk)
+            row["oc_relay_rank"] = oc_r_rank.get(pk)
+            row["oc_ranked_of"] = oc_u_total if pk in oc_u_rank else oc_r_total
         out[pk] = row
     return out, total
 
@@ -447,6 +505,7 @@ def main():
         "source": BASE,
         "list": "role=repeater",
         "repeaters_total": rank_total,
+        "oc": "Orange County rank: same CoreScope usefulness_score and relay_count_24h, ranked only among role=repeater nodes whose advertised position falls inside Orange County, CA (county outline test; positions are not stored). Lake Mathews (Riverside County) is excluded.",
         "usefulness": "CoreScope usefulness_score (grade is CoreScope usefulness_grade)",
         "relays": "CoreScope relay_count_24h among role=repeater",
         "neighbors": "CoreScope all-time neighbor_degree rank among nodes with edges (importance.degree_rank / nodes_with_edges from /reach)",

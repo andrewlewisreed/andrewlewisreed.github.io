@@ -148,7 +148,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 <section class="board" id="board"><div class="board-unavail">Loading CoreScope ranking…</div></section>
 <section class="grid" id="cards"><div class="card">Loading…</div></section>
 <p class="note">Tuned per <a href="https://wiki.wcmesh.com/whitepapers/" rel="noopener">WCMesh whitepapers</a> to reduce packet collisions; reviewed weekly.</p>
-<p class="note">The ranking strip uses CoreScope’s own usefulness grade and score, and rank among CoreScope repeaters by usefulness and by relays in the last 24 hours. Neighbour rank (all-time) is CoreScope’s rank by neighbour count among all nodes with edges. Heard and two-way counts use CoreScope’s last 7 days (two-way = bidirectional links with at least 20 packets). Farthest link is shown only when CoreScope has a distance. Uptime 7d is CoreScope availability. Weekly ▲▼ is the change in relays/24h from the Monday 8:05 AM PT baseline. Radio telemetry comes from the hourly repeater login when it is available. Every numeric metric the repeaters report is charted below; packet counters are cumulative since boot, so they are charted as per-hour rates between polls, and an interval is skipped when a repeater rebooted (uptime or a counter went down). Collision ratios use the same intervals: receive error ratio = errors ÷ (received + errors), flood duplicate ratio = flood dups ÷ flood received.</p>
+<p class="note">The ranking strip uses CoreScope’s own usefulness grade and score, and rank among CoreScope repeaters by usefulness and by relays in the last 24 hours. Neighbour rank (all-time) is CoreScope’s rank by neighbour count among all nodes with edges. Heard and two-way counts use CoreScope’s last 7 days (two-way = bidirectional links with at least 20 packets). Farthest link is shown only when CoreScope has a distance. Uptime 7d is CoreScope availability. Orange County (OC) rank is among CoreScope repeaters inside Orange County, CA. Weekly ▲▼ is the change in relays/24h from the Monday 8:05 AM PT baseline. Radio telemetry comes from the hourly repeater login when it is available. Every numeric metric the repeaters report is charted below; packet counters are cumulative since boot, so they are charted as per-hour rates between polls, and an interval is skipped when a repeater rebooted (uptime or a counter went down). Collision ratios use the same intervals: receive error ratio = errors ÷ (received + errors), flood duplicate ratio = flood dups ÷ flood received.</p>
 
 <section class="block">
   <h2>Radio telemetry</h2>
@@ -340,6 +340,11 @@ function rankLine(rank, total){
   const of = (total != null && Number.isFinite(Number(total))) ? Math.round(Number(total)).toLocaleString("en-US") : "—";
   return "#" + r.toLocaleString("en-US") + " of " + of;
 }
+function ocLine(r){
+  if(r.oc_ranked_of == null || r.oc_usefulness_rank == null) return "";
+  return `<div class="meta"><b>Orange County</b> ${rankLine(r.oc_usefulness_rank, r.oc_ranked_of)} usefulness
+        · ${rankLine(r.oc_relay_rank, r.oc_ranked_of)} relays/24h</div>`;
+}
 function nbrRankLine(r){
   if(r.neighbor_rank == null || !Number.isFinite(Number(r.neighbor_rank))) return "—";
   const rank = Math.round(Number(r.neighbor_rank)).toLocaleString("en-US");
@@ -387,13 +392,14 @@ function renderBoard(){
       <div class="meta">${reachLine(r)}</div>
       <div class="meta"><b>${pct01(r.usefulness_score, 0)}</b> usefulness
         · ${rankLine(r.relay_rank, r.ranked_of || total)} relays/24h</div>
+      ${ocLine(r)}
       <div class="meta">Traffic share ${pct01(r.traffic_share_score, 1)} · Bridge ${pct01(r.bridge_score, 1)}</div>
     </article>`;
   }).join("");
   el.className = "board";
   el.innerHTML = `<div class="board-head">
       <h2>CoreScope ranking</h2>
-      <p>Among ${esc(String(n))} CoreScope repeaters. Neighbour rank is CoreScope’s all-time rank by neighbour count among nodes with edges. Grade and usefulness score are CoreScope’s own. Relay rank is by CoreScope relays in the last 24 hours.</p>
+      <p>Among ${esc(String(n))} CoreScope repeaters. Neighbour rank is CoreScope’s all-time rank by neighbour count among nodes with edges. Grade and usefulness score are CoreScope’s own. Relay rank is by CoreScope relays in the last 24 hours. Orange County rank uses the same usefulness score and 24-hour relays, ranked only among CoreScope repeaters located in Orange County; Lake Mathews is in Riverside County and is not ranked there.</p>
     </div><div class="board-grid">${cards}</div>`;
 }
 function render(){
