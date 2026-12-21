@@ -1,14 +1,14 @@
 {
-    "updated_at":  "2026-12-20T17:23:43-08:00",
+    "updated_at":  "2026-12-20T18:16:46-08:00",
     "source":  "reed-export/repeater_status.json",
     "repeaters":  [
                       {
                           "name":  "Saigon",
                           "short":  "Saigon",
                           "slug":  "saigon",
-                          "ok":  true,
-                          "stale":  false,
-                          "polled_at":  "2026-12-20T14:16:27-08:00",
+                          "ok":  false,
+                          "stale":  true,
+                          "polled_at":  "2026-12-20T18:16:46-08:00",
                           "ok_at":  "2026-12-20T14:16:27-08:00",
                           "battery_v":  4.11,
                           "temperature_c":  36.2,
