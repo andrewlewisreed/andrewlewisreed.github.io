@@ -1,5 +1,5 @@
 {
-    "updated_at":  "2026-12-21T23:23:11-08:00",
+    "updated_at":  "2026-12-22T00:22:47-08:00",
     "source":  "reed-export/repeater_status.json",
     "repeaters":  [
                       {
@@ -97,7 +97,7 @@
                           "slug":  "wayne",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-21T23:20:31-08:00",
+                          "polled_at":  "2026-12-22T00:22:47-08:00",
                           "ok_at":  "2026-12-21T19:19:34-08:00",
                           "battery_v":  3.79,
                           "temperature_c":  16.7,
