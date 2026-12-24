@@ -1,5 +1,5 @@
 {
-    "updated_at":  "2026-12-23T19:22:59-08:00",
+    "updated_at":  "2026-12-23T20:23:31-08:00",
     "source":  "reed-export/repeater_status.json",
     "repeaters":  [
                       {
@@ -68,7 +68,7 @@
                           "slug":  "wardcamp",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-23T18:25:28-08:00",
+                          "polled_at":  "2026-12-23T19:25:41-08:00",
                           "ok_at":  "2026-12-23T14:22:48-08:00",
                           "battery_v":  4.14,
                           "temperature_c":  19.2,
@@ -98,7 +98,7 @@
                           "slug":  "wayne",
                           "ok":  false,
                           "stale":  true,
-                          "polled_at":  "2026-12-23T19:22:59-08:00",
+                          "polled_at":  "2026-12-23T20:23:31-08:00",
                           "ok_at":  "2026-12-22T08:20:57-08:00",
                           "battery_v":  4.18,
                           "uptime_s":  1102051,
