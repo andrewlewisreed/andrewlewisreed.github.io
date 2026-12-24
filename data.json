@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T22:48:07Z",
+ "updated_at": "2026-12-24T03:08:06Z",
  "repeaters": [
   {
    "name": "Mr. Wayne SNA",
@@ -36,7 +36,6 @@
    "avail_pct": 100.0,
    "avail_stale": true,
    "relays_spark": [
-    6348,
     6378,
     6375,
     6270,
@@ -83,6 +82,7 @@
     6620,
     6199,
     6199,
+    6199,
     6199
    ]
   },
@@ -121,7 +121,6 @@
    "avail_pct": 100.0,
    "avail_stale": true,
    "relays_spark": [
-    2601,
     2625,
     2632,
     2627,
@@ -168,6 +167,7 @@
     1313,
     1198,
     1198,
+    1198,
     1198
    ]
   },
@@ -180,7 +180,7 @@
    "last_heard": "2026-12-23T02:52:52Z",
    "relays_24h": 288,
    "relays_1h": 1,
-   "online": true,
+   "online": false,
    "status_stale": true,
    "heard_nodes": 18,
    "two_way": 9,
@@ -206,7 +206,6 @@
    "avail_pct": 54.8,
    "avail_stale": true,
    "relays_spark": [
-    266,
     270,
     264,
     257,
@@ -253,6 +252,7 @@
     348,
     288,
     288,
+    288,
     288
    ]
   },
@@ -291,7 +291,6 @@
    "avail_pct": 99.4,
    "avail_stale": true,
    "relays_spark": [
-    544,
     549,
     552,
     554,
@@ -338,6 +337,7 @@
     595,
     529,
     529,
+    529,
     529
    ]
   },
@@ -376,7 +376,6 @@
    "avail_pct": 64.9,
    "avail_stale": true,
    "relays_spark": [
-    89,
     87,
     85,
     87,
@@ -421,6 +420,7 @@
     121,
     134,
     141,
+    102,
     102,
     102,
     102
