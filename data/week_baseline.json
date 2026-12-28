@@ -1,28 +1,28 @@
 {
- "week_of": "2026-12-21T08:05:00-08:00",
- "captured_at": "2026-12-21T22:58:25Z",
+ "week_of": "2026-12-28T08:05:00-08:00",
+ "captured_at": "2026-12-28T19:57:32Z",
  "timezone": "America/Los_Angeles",
  "note": "Weekly baseline captured at the first update on or after Monday 8:05 AM PT.",
  "repeaters": {
   "saigon": {
-   "relays_24h": 1334,
-   "two_way": 81
+   "relays_24h": 1022,
+   "two_way": 65
   },
   "funky": {
-   "relays_24h": 189,
-   "two_way": 9
+   "relays_24h": 17,
+   "two_way": 5
   },
   "wardcamp": {
-   "relays_24h": 65,
-   "two_way": 12
+   "relays_24h": 14,
+   "two_way": 9
   },
   "wayne": {
-   "relays_24h": 5449,
-   "two_way": 50
+   "relays_24h": 3450,
+   "two_way": 45
   },
   "lakemathews": {
-   "relays_24h": 453,
-   "two_way": 26
+   "relays_24h": 105,
+   "two_way": 22
   }
  }
 }
